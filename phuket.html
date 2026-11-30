@@ -1,0 +1,1262 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notre lune de miel à Phuket · Du 24 décembre 2026 au 5 janvier 2027</title>
+<meta name="theme-color" content="#E8457C">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌺</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blush:#FFF7F2; --petal:#FFE3EC; --pink:#E8457C; --pink-d:#B8285C; --rose:#FF7EA8;
+  --sea:#13A8A4; --sea-d:#0B6F6C; --sea-l:#DDF6F4;
+  --mango:#FFB627; --mango-l:#FFF3D1; --mango-d:#8A5A00; --coral:#FF7A59;
+  --plum:#3A1E3B; --muted:#76586C; --line:#F3D9E2;
+  --script:'Great Vibes',cursive; --serif:'Playfair Display',Georgia,serif; --sans:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --shadow:0 2px 4px rgba(184,40,92,.05),0 12px 32px rgba(184,40,92,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:190px}
+body{margin:0;color:var(--plum);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(circle at 8% 12%,#FFE3EC 0,transparent 32%),
+    radial-gradient(circle at 92% 38%,#DDF6F4 0,transparent 30%),
+    radial-gradient(circle at 15% 70%,#FFF3D1 0,transparent 30%),
+    radial-gradient(circle at 85% 92%,#FFE3EC 0,transparent 30%),
+    var(--blush);
+  background-attachment:fixed}
+a{color:var(--pink-d)}
+h1,h2,h3,h4{margin:0}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+main,.intro,.bar,footer{position:relative;z-index:1}
+
+/* ---------- pétales qui tombent ---------- */
+.petals{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.petals span{position:absolute;top:-40px;width:var(--s,22px);height:var(--s,22px);opacity:.6;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-20 -20 40 40'%3E%3Cg fill='%23fff' stroke='%23F4B6CB' stroke-width='.8'%3E%3Cpath d='M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z'/%3E%3Cpath transform='rotate(72)' d='M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z'/%3E%3Cpath transform='rotate(144)' d='M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z'/%3E%3Cpath transform='rotate(216)' d='M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z'/%3E%3Cpath transform='rotate(288)' d='M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z'/%3E%3C/g%3E%3Ccircle r='3.5' fill='%23FFC93C'/%3E%3C/svg%3E") center/contain no-repeat;
+  animation:fall var(--d,16s) linear infinite;animation-delay:var(--w,0s)}
+@keyframes fall{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--x,60px),110vh) rotate(540deg)}}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:max(640px,46vw);overflow:hidden;text-align:center}
+.hero>svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.hero-text{position:relative;z-index:2;padding:clamp(118px,11vw,165px) 20px 0}
+.flag{font-size:26px;margin:0}
+.script{font-family:var(--script);font-weight:400;color:var(--pink-d);font-size:clamp(40px,6vw,66px);line-height:1;margin:4px 0 0}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(66px,12vw,138px);line-height:.95;letter-spacing:-.01em;color:var(--plum);margin-top:2px}
+.datepill{display:inline-block;margin-top:18px;padding:10px 22px;border-radius:999px;background:rgba(255,255,255,.88);font-weight:800;font-size:clamp(15px,2vw,18px);box-shadow:0 6px 20px rgba(184,40,92,.15)}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:70px;z-index:3}
+.lt{animation:drift 6s ease-in-out infinite alternate;transform-box:fill-box}
+@keyframes drift{from{transform:translateY(0)}to{transform:translateY(-22px)}}
+
+/* ---------- Intro ---------- */
+.intro{text-align:center;padding:16px 20px 36px;max-width:820px;margin:0 auto}
+.pill-big{display:inline-flex;align-items:center;gap:10px;margin:0;padding:10px 22px;border-radius:999px;background:linear-gradient(90deg,var(--pink),var(--rose));color:#fff;font-weight:800;font-size:17px;box-shadow:0 8px 22px rgba(232,69,124,.3)}
+.lead{font-family:var(--serif);font-style:italic;font-size:clamp(19px,2.6vw,23px);line-height:1.5;margin:20px 0 0}
+.countdown{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:10px 20px;border-radius:999px;background:var(--mango-l);border:2px dashed var(--mango);font-weight:800}
+.toc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+.toc a{color:var(--plum);text-decoration:none;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);transition:all .2s}
+.toc a:hover{background:var(--pink);color:#fff;border-color:var(--pink);transform:translateY(-2px)}
+
+/* ---------- Barre de progression ---------- */
+.bar{position:sticky;top:0;z-index:20;background:rgba(255,247,242,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar .wrap{padding-top:12px;padding-bottom:10px}
+.bar-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:14px;font-weight:700}
+.bar-top strong{font-family:var(--serif);font-size:22px;color:var(--pink-d)}
+.progress{position:relative;height:14px;border-radius:999px;background:var(--petal);margin:8px 0 12px}
+.progress .fill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:999px;background:linear-gradient(90deg,var(--sea),var(--pink) 55%,var(--mango));transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.progress .thumb{position:absolute;top:50%;left:0;width:28px;height:28px;transform:translate(-50%,-50%);transition:left .6s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 2px 4px rgba(184,40,92,.35))}
+.progress .thumb svg{width:100%;height:100%;fill:var(--pink);stroke:#fff;stroke-width:2}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--plum);text-decoration:none;white-space:nowrap;transition:all .2s}
+.chip:hover{border-color:var(--pink)}
+.chip .c{font-size:11px;color:var(--muted);font-weight:600}
+.chip.done{background:var(--pink);border-color:var(--pink);color:#fff}
+.chip.done .c{color:#fff}
+.chip.today{box-shadow:0 0 0 3px rgba(255,182,39,.55)}
+
+/* ---------- Recherche ---------- */
+.search{position:relative;margin-bottom:10px}
+.search input{width:100%;font:600 15px var(--sans);padding:11px 46px;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--plum);outline:none;-webkit-appearance:none;appearance:none;transition:border-color .2s,box-shadow .2s}
+.search input::placeholder{color:#A88A9C}
+.search input:focus{border-color:var(--pink);box-shadow:0 0 0 4px rgba(232,69,124,.15)}
+.search input::-webkit-search-cancel-button{display:none}
+.s-ico{position:absolute;left:16px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--pink-d);pointer-events:none}
+.s-clear{position:absolute;right:7px;top:50%;width:32px;height:32px;transform:translateY(-50%);border-radius:50%;border:0;background:var(--petal);color:var(--pink-d);font-size:20px;line-height:1;cursor:pointer}
+.s-clear:hover{background:var(--pink);color:#fff}
+.s-key{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:12px;font-weight:800;color:#A88A9C;border:1px solid var(--line);border-radius:6px;padding:1px 7px;pointer-events:none}
+.results{position:absolute;left:0;right:0;top:calc(100% + 8px);max-height:min(62vh,480px);overflow:auto;overscroll-behavior:contain;background:#fff;border-radius:22px;box-shadow:0 22px 50px rgba(58,30,59,.22);border:1px solid var(--line);padding:6px;z-index:30}
+.results .rh{padding:8px 12px 6px;font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.res{display:block;width:100%;text-align:left;border:0;background:none;font:inherit;color:var(--plum);padding:10px 12px;border-radius:14px;cursor:pointer}
+.res:hover,.res.active{background:#FFF3F6}
+.res small{display:block;font-size:12px;font-weight:800;color:var(--pink-d);margin-bottom:2px}
+.res span{display:block;font-size:14px;line-height:1.45}
+.empty{padding:16px 14px;font-size:14px;color:var(--muted)}
+mark{background:#FFE08A;color:inherit;border-radius:4px;padding:0 2px}
+.flash{animation:flash 2.4s ease}
+@keyframes flash{0%,35%{background:#FFF0B3;box-shadow:0 0 0 5px #FFE08A;border-radius:12px}100%{box-shadow:0 0 0 0 rgba(255,224,138,0)}}
+@media (max-width:640px){.s-key{display:none}}
+
+/* ---------- Sections ---------- */
+section.block{padding:60px 0 6px}
+.sec-head{text-align:center;margin-bottom:26px}
+.sec-head .num{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#fff;border:2px solid var(--petal);font-family:var(--serif);font-weight:700;font-size:20px;color:var(--pink-d);box-shadow:var(--shadow)}
+.sec-head h2{font-family:var(--serif);font-weight:700;font-size:clamp(28px,4.6vw,42px);line-height:1.15;margin-top:12px}
+.sec-head p{color:var(--muted);margin:10px auto 0;max-width:640px}
+.sec-head .orn{display:block;font-family:var(--script);font-size:34px;color:var(--pink);line-height:1;margin-top:4px}
+.card{background:#fff;border-radius:26px;box-shadow:var(--shadow);border:1px solid #FBE7EE}
+
+/* Hôtels */
+.hotels{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.hotel{overflow:hidden;display:flex;flex-direction:column}
+.hotel-top{padding:22px 22px 18px;position:relative}
+.hotel-top .ico{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#fff;font-size:28px;box-shadow:0 6px 16px rgba(0,0,0,.08)}
+.hotel-top h3{font-family:var(--serif);font-size:21px;line-height:1.25;margin-top:12px}
+.hotel-top .when{font-weight:800;margin-top:6px}
+.hotel-body{padding:18px 22px 22px;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.hotel-body p{margin:0}
+.hotel-body ul{margin:0;padding-left:20px}
+
+/* Toolbar */
+.toolbar{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:-6px 0 20px}
+.btn{display:inline-flex;align-items:center;gap:6px;font:700 14px var(--sans);padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--plum);text-decoration:none;cursor:pointer;transition:all .2s}
+.btn:hover{border-color:var(--pink);color:var(--pink-d);transform:translateY(-1px)}
+.btn.hot{background:var(--mango);border-color:var(--mango);color:var(--plum)}
+
+/* Jours */
+.days{display:flex;flex-direction:column;gap:16px}
+details.day{background:#fff;border-radius:28px;box-shadow:var(--shadow);border:2px solid transparent;overflow:hidden;transition:border-color .3s}
+details.day.complete{border-color:#F7B6CB}
+details.day.today{border-color:var(--mango);box-shadow:0 0 0 4px rgba(255,182,39,.25),var(--shadow)}
+summary{list-style:none;cursor:pointer;padding:18px 20px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+.medal{position:relative;width:70px;height:70px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;line-height:1;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.medal small{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.medal b{font-family:var(--serif);font-size:26px;margin:2px 0}
+.medal span{font-size:11px;font-weight:700;text-transform:uppercase}
+.medal.h1{background:linear-gradient(140deg,#C9306A,#E8457C)}
+.medal.h2{background:linear-gradient(140deg,#0B6F6C,#0E8E8A)}
+.medal.h3{background:linear-gradient(140deg,#FFC93C,#FFA62B);color:var(--plum)}
+.medal .next{position:absolute;right:-2px;bottom:-2px;width:22px;height:22px;border-radius:50%;border:3px solid #fff}
+.next.h2{background:#13A8A4}.next.h3{background:#FFB627}
+.sum-date{font-size:13px;font-weight:800;color:var(--pink-d);text-transform:uppercase;letter-spacing:.08em}
+summary h3{font-family:var(--serif);font-size:clamp(19px,2.7vw,25px);line-height:1.2;margin-top:2px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:8px;font-size:13px;font-weight:700;color:var(--muted)}
+.mini{display:flex;align-items:center;gap:8px}
+.mini .track{width:90px;height:7px;border-radius:9px;background:var(--petal);overflow:hidden}
+.mini .track i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--mango));transition:width .4s}
+.today-badge{background:var(--mango);color:var(--plum);font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+.chev{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--petal);color:var(--pink-d);transition:transform .3s}
+details[open] .chev{transform:rotate(180deg)}
+details.day.star summary{background:linear-gradient(120deg,#0B6F6C,#0E8E8A 60%,#13A8A4);color:#fff}
+details.day.star .sum-date{color:#FFE7A0}
+details.day.star .meta{color:#E3FFFD}
+details.day.star .mini .track{background:rgba(255,255,255,.25)}
+details.day.star .chev{background:rgba(255,255,255,.2);color:#fff}
+details.day.star .medal{background:#fff;color:var(--sea-d)}
+.ribbon{display:inline-block;margin:0;padding:8px 18px;border-radius:999px;background:var(--mango-l);border:2px dashed var(--mango);font-family:var(--serif);font-style:italic;font-weight:600;font-size:18px;color:var(--mango-d);text-decoration:underline;text-decoration-color:var(--mango);text-underline-offset:4px}
+.day-body{padding:6px 22px 24px;display:flex;flex-direction:column;gap:14px}
+.objective{margin:0;padding:14px 18px;border-radius:18px;background:linear-gradient(90deg,var(--petal),#FFF0E6);font-weight:800}
+.period{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-style:italic;font-weight:600;font-size:20px;color:var(--pink-d);margin:8px 0 4px}
+.period::after{content:"";flex:1;border-bottom:2px dotted #F4C3D3}
+.period .ic{font-style:normal;font-size:20px}
+.minor{font-weight:800;margin:4px 0 2px}
+.list{display:flex;flex-direction:column;gap:2px}
+.sublist{margin-left:38px;display:flex;flex-direction:column;gap:2px}
+label.item{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;padding:7px 10px;border-radius:14px;cursor:pointer;transition:background .15s}
+label.item:hover{background:#FFF3F6}
+label.item input{position:absolute;opacity:0;pointer-events:none}
+.hb{width:28px;height:28px;display:block}
+.hb svg{width:28px;height:28px;fill:#fff;stroke:#E7A9BF;stroke-width:1.8;transition:fill .2s,stroke .2s}
+label.item input:checked + .hb svg{fill:var(--pink);stroke:var(--pink);animation:pop .4s ease}
+label.item input:focus-visible + .hb{outline:3px solid var(--sea);outline-offset:2px;border-radius:8px}
+@keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
+.txt{padding-top:2px;transition:color .2s}
+label.item input:checked ~ .txt{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--pink);text-decoration-thickness:2px}
+label.item.head .txt{font-family:var(--serif);font-style:italic;font-weight:600;font-size:20px;color:var(--pink-d)}
+.para{margin:0}
+.box{border-radius:18px;padding:14px 18px;background:var(--mango-l);border:1px dashed #F6CF78;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.box h4{font-size:16px;font-weight:800;display:flex;gap:8px;align-items:center}
+.box ul{margin:0;padding-left:20px}
+.box p{margin:0}
+.lnk{margin:0;font-size:15px;overflow-wrap:anywhere}
+.lnk a{font-weight:700}
+.warn{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;margin:0;padding:14px 16px;border-radius:18px;background:#FFE9E2;color:#7A2E1A;font-size:15px}
+.budget{border-radius:20px;background:var(--sea-l);padding:16px 20px;color:#0A4A48}
+.budget h4{font-family:var(--serif);font-size:18px;margin-bottom:6px;color:var(--sea-d)}
+.budget ul{list-style:none;margin:0;padding:0}
+.budget li{display:flex;justify-content:space-between;gap:16px;padding:6px 0;border-bottom:1px dashed #A8E0DC;font-size:15px}
+.budget li:last-child{border-bottom:0}
+.budget li span:last-child{text-align:right;font-weight:700}
+.total{margin:10px 0 0;padding-top:12px;border-top:2px solid #A8E0DC;font-weight:800}
+.total .amt{display:inline-block;padding:3px 12px;border-radius:999px;background:var(--pink);color:#fff;font-family:var(--serif);font-size:18px}
+
+/* Options : cartes postales */
+.postcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.postcard{padding:22px;position:relative;transition:transform .25s}
+.postcard:nth-child(odd){transform:rotate(-1deg)}.postcard:nth-child(even){transform:rotate(1deg)}
+.postcard:hover{transform:rotate(0) translateY(-3px)}
+.postcard::before{content:"";position:absolute;top:-10px;left:50%;width:90px;height:22px;transform:translateX(-50%) rotate(-2deg);background:rgba(255,182,39,.55);border-radius:4px}
+.postcard h3{font-family:var(--serif);font-size:21px;margin-bottom:8px}
+.postcard ul{margin:0;padding-left:20px;font-size:15px}
+
+/* Tableau */
+.tablewrap{overflow-x:auto;border-radius:24px;background:#fff;box-shadow:var(--shadow);border:1px solid #FBE7EE}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+th,td{text-align:left;padding:13px 18px;border-bottom:1px solid #FBE7EE;vertical-align:top}
+th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:var(--petal);color:var(--pink-d)}
+tr:last-child td{border-bottom:0}
+.tag{display:inline-block;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--sea-l);color:var(--sea-d);white-space:nowrap}
+.tag.s{background:var(--mango-l);color:var(--mango-d)}
+
+/* Budget global */
+.stack{display:flex;flex-direction:column;gap:14px}
+.stack > p{margin:0}
+.envelope{padding:22px 24px;text-align:center}
+.envelope .script{font-size:clamp(34px,5vw,48px)}
+.envelope p{margin:8px 0 0}
+.tracker{padding:12px 22px 22px}
+.tr-row{display:grid;grid-template-columns:minmax(0,1fr) 150px 130px;gap:12px;align-items:center;padding:11px 0;border-bottom:1px dashed var(--line)}
+.tr-row.h{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--pink-d)}
+.tr-row.h span:nth-child(2),.tr-row.h span:nth-child(3){text-align:right}
+.tr-row .bud{text-align:right;font-weight:800}
+.tr-row input{width:100%;font:700 15px var(--sans);padding:8px 10px;border-radius:12px;border:1px solid var(--line);background:#FFFBF8;color:var(--plum);text-align:right}
+.tr-row input:focus{outline:3px solid rgba(19,168,164,.35);border-color:var(--sea)}
+.tr-row .meter{grid-column:1/-1;height:7px;border-radius:9px;background:var(--petal);overflow:hidden;margin-top:-4px}
+.tr-row .meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sea),var(--mango));transition:width .3s}
+.tr-row .meter i.over{background:#D64A3A}
+.tr-row.tot{border-bottom:0;font-weight:800;font-size:17px}
+.tr-row.tot .bud{color:var(--pink-d);font-family:var(--serif);font-size:20px}
+.sumgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.sumgrid div{border-radius:18px;padding:12px 16px;background:var(--petal)}
+.sumgrid div:nth-child(2){background:var(--sea-l)}
+.sumgrid div:nth-child(3){background:var(--mango-l)}
+.sumgrid b{display:block;font-family:var(--serif);font-size:22px}
+.sumgrid span{font-size:13px;font-weight:700;color:var(--muted)}
+.neg{color:#B23A2B}
+.listcard{padding:22px}
+.listcard h3{font-family:var(--serif);font-size:21px;margin-bottom:8px}
+.listcard ul,.listcard ol{margin:0;padding-left:22px;font-size:15px}
+.listcard p{margin:0 0 6px;font-size:15px}
+.hl{background:linear-gradient(transparent 55%,#FFD3E0 55%);font-weight:800}
+
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.grid3 .listcard:nth-child(1){border-top:6px solid var(--pink)}
+.grid3 .listcard:nth-child(2){border-top:6px solid var(--sea)}
+.grid3 .listcard:nth-child(3){border-top:6px solid var(--mango)}
+.grid3 .listcard:nth-child(4){border-top:6px solid var(--coral)}
+.prep .mini .track{width:130px}
+
+.linkgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.linkgrid a{display:block;padding:14px 18px;border-radius:18px;background:#fff;border:1px solid #FBE7EE;text-decoration:none;color:var(--plum);box-shadow:var(--shadow);transition:all .2s;overflow-wrap:anywhere}
+.linkgrid a b{display:block}
+.linkgrid a span{font-size:13px;color:var(--pink-d)}
+.linkgrid a:hover{transform:translateY(-2px);border-color:var(--pink)}
+
+.goal{position:relative;overflow:hidden;background:linear-gradient(150deg,#3A1E3B,#5B2752 60%,#7A2E5E);color:#FFF1F5;border-radius:32px;padding:44px 30px;text-align:center}
+.goal .script{color:#FFC2D6;font-size:clamp(46px,7vw,72px)}
+.goal h2{font-family:var(--serif);font-size:clamp(24px,3.6vw,32px);margin-top:10px}
+.goal ol{text-align:left;max-width:560px;margin:20px auto 0;padding-left:24px;display:grid;gap:6px;font-size:17px}
+.goal .final{max-width:640px;margin:24px auto 0;font-family:var(--serif);font-style:italic;font-size:20px;color:#FFD98A}
+
+footer{padding:50px 20px 64px;text-align:center;color:var(--muted);font-size:14px}
+footer .script{font-size:40px}
+
+/* Toast et cœurs */
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,calc(100% + 40px));visibility:hidden;background:var(--plum);color:#fff;padding:12px 22px;border-radius:999px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .45s cubic-bezier(.2,.8,.2,1);z-index:50;max-width:calc(100% - 32px);text-align:center}
+.toast.show{transform:translate(-50%,0);visibility:visible}
+.burst{position:fixed;bottom:-30px;pointer-events:none;z-index:40;animation:float 2.8s ease-in forwards}
+@keyframes float{to{transform:translateY(-108vh) rotate(30deg);opacity:0}}
+
+@media (max-width:640px){
+  summary{grid-template-columns:auto minmax(0,1fr);padding:16px 14px;gap:12px}
+  summary .chev{display:none}
+  .medal{width:60px;height:60px}.medal b{font-size:22px}
+  .day-body{padding:4px 14px 20px}
+  .sublist{margin-left:26px}
+  .tr-row{grid-template-columns:minmax(0,1fr) 110px}
+  .tr-row .bud{grid-column:1/-1;text-align:left;font-weight:700;color:var(--muted);margin-top:-8px;order:2}
+  .tr-row.h span:nth-child(2){display:none}
+  .sumgrid{grid-template-columns:1fr}
+  .postcard:nth-child(n){transform:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.petals{display:none}}
+@media print{.bar,.toolbar,footer .btn,.toc,.petals,.countdown{display:none}details.day{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<div class="petals" aria-hidden="true">
+  <span style="left:4%;--d:17s;--w:-3s;--x:80px;--s:20px"></span>
+  <span style="left:14%;--d:21s;--w:-11s;--x:-40px;--s:26px"></span>
+  <span style="left:27%;--d:15s;--w:-7s;--x:70px;--s:18px"></span>
+  <span style="left:39%;--d:23s;--w:-15s;--x:-60px;--s:24px"></span>
+  <span style="left:52%;--d:19s;--w:-1s;--x:50px;--s:20px"></span>
+  <span style="left:64%;--d:25s;--w:-9s;--x:-80px;--s:28px"></span>
+  <span style="left:76%;--d:18s;--w:-13s;--x:60px;--s:18px"></span>
+  <span style="left:88%;--d:22s;--w:-5s;--x:-50px;--s:24px"></span>
+  <span style="left:95%;--d:20s;--w:-17s;--x:-90px;--s:20px"></span>
+</div>
+
+<header class="hero">
+  <svg class="scene" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#FFC4D8"/><stop offset=".5" stop-color="#FFCDAE"/><stop offset=".74" stop-color="#FFE6A8"/>
+      </linearGradient>
+      <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#FFF4B8"/><stop offset="1" stop-color="#FF9670"/>
+      </linearGradient>
+      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#2CC7C1"/><stop offset="1" stop-color="#0E8E8A"/>
+      </linearGradient>
+      <symbol id="lan" viewBox="0 0 30 40">
+        <path d="M5 3 Q15 -1 25 3 L22 31 Q15 35 8 31 Z" fill="#FFD36B"/>
+        <path d="M8 6 Q15 3 22 6 L20 28 Q15 31 10 28 Z" fill="#FFF0B8"/>
+        <ellipse cx="15" cy="33" rx="4" ry="2" fill="#FF9A3C"/>
+      </symbol>
+      <symbol id="fl" viewBox="-20 -20 40 40">
+        <g fill="#FFFFFF" stroke="#F4B6CB" stroke-width=".8">
+          <path d="M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z"/><path transform="rotate(72)" d="M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z"/><path transform="rotate(144)" d="M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z"/><path transform="rotate(216)" d="M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z"/><path transform="rotate(288)" d="M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z"/>
+        </g>
+        <circle r="3.8" fill="#FFC93C"/>
+      </symbol>
+      <symbol id="flp" viewBox="-20 -20 40 40">
+        <g fill="#FF9EC0" stroke="#E8457C" stroke-width=".8">
+          <path d="M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z"/><path transform="rotate(72)" d="M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z"/><path transform="rotate(144)" d="M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z"/><path transform="rotate(216)" d="M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z"/><path transform="rotate(288)" d="M0 0C-6-4-7-14 0-18C7-14 6-4 0 0Z"/>
+        </g>
+        <circle r="3.8" fill="#FFE07A"/>
+      </symbol>
+      <g id="crown">
+        <path d="M0 0 C50 -40 120 -30 160 10 C110 -10 60 -5 0 0Z" fill="#1F7A66"/>
+        <path d="M0 0 C30 -70 90 -100 140 -90 C90 -75 50 -45 0 0Z" fill="#26896F"/>
+        <path d="M0 0 C-30 -60 -60 -80 -90 -80 C-50 -50 -20 -30 0 0Z" fill="#1F7A66"/>
+        <path d="M0 0 C-40 0 -80 30 -100 70 C-60 40 -30 20 0 0Z" fill="#26896F"/>
+        <path d="M0 0 C30 30 45 70 48 120 C25 80 10 40 0 0Z" fill="#1F7A66"/>
+      </g>
+    </defs>
+    <rect width="1440" height="640" fill="url(#sky)"/>
+    <g fill="#fff" opacity=".75">
+      <ellipse cx="250" cy="210" rx="74" ry="22"/><ellipse cx="292" cy="194" rx="46" ry="26"/>
+      <ellipse cx="1170" cy="170" rx="84" ry="22"/><ellipse cx="1128" cy="156" rx="46" ry="25"/>
+    </g>
+    <circle cx="720" cy="470" r="190" fill="url(#sun)"/>
+    <use href="#lan" class="lt" x="372" y="240" width="30" height="40"/>
+    <use href="#lan" class="lt" style="animation-delay:-2s" x="456" y="168" width="24" height="32"/>
+    <use href="#lan" class="lt" style="animation-delay:-4s" x="300" y="330" width="20" height="27"/>
+    <use href="#lan" class="lt" style="animation-delay:-1s" x="560" y="118" width="18" height="24"/>
+    <use href="#lan" class="lt" style="animation-delay:-3s" x="890" y="140" width="20" height="27"/>
+    <use href="#lan" class="lt" style="animation-delay:-5s" x="986" y="214" width="28" height="37"/>
+    <use href="#lan" class="lt" style="animation-delay:-2.5s" x="1084" y="290" width="22" height="29"/>
+    <use href="#lan" class="lt" style="animation-delay:-4.5s" x="1232" y="230" width="26" height="35"/>
+    <path d="M836 318 q12 -12 24 0 q12 -12 24 0" stroke="#7A3E5C" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M898 340 q10 -10 20 0 q10 -10 20 0" stroke="#7A3E5C" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path transform="translate(872 270) scale(1.2)" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#E8457C"/>
+    <path d="M420 470 C440 400 480 380 510 400 C540 360 580 370 600 470 Z" fill="#F2A7BF" opacity=".6"/>
+    <path d="M860 470 C880 420 910 410 930 425 C950 400 990 405 1010 470 Z" fill="#F2A7BF" opacity=".6"/>
+    <path d="M0 470 L0 330 C40 300 90 310 120 350 C150 300 200 300 230 360 C260 410 270 440 300 470 Z" fill="#2FA38F"/>
+    <path d="M1150 470 C1160 400 1190 360 1230 360 C1270 360 1290 400 1300 430 C1320 400 1370 390 1440 420 L1440 470 Z" fill="#2FA38F"/>
+    <rect y="470" width="1440" height="170" fill="url(#sea)"/>
+    <rect x="600" y="486" width="240" height="7" rx="3.5" fill="#FFE8A3" opacity=".9"/>
+    <rect x="630" y="506" width="180" height="7" rx="3.5" fill="#FFE8A3" opacity=".9"/>
+    <rect x="660" y="526" width="120" height="7" rx="3.5" fill="#FFE8A3" opacity=".9"/>
+    <rect x="690" y="546" width="60" height="7" rx="3.5" fill="#FFE8A3" opacity=".9"/>
+    <g fill="#fff" opacity=".5"><rect x="960" y="520" width="120" height="4" rx="2"/><rect x="1040" y="560" width="90" height="4" rx="2"/><rect x="250" y="510" width="110" height="4" rx="2"/></g>
+    <rect x="456" y="528" width="4" height="32" fill="#8B4A2B"/>
+    <rect x="556" y="528" width="4" height="32" fill="#8B4A2B"/>
+    <path d="M446 524 Q506 508 576 524 L576 532 L446 532 Z" fill="#FF7EA8"/>
+    <path transform="translate(497 488) scale(.75)" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#E8457C"/>
+    <path d="M420 560 L610 560 C600 584 568 594 500 594 C460 594 436 582 420 560 Z" fill="#8B4A2B"/>
+    <path d="M606 562 L640 528 L648 534 L618 568 Z" fill="#8B4A2B"/>
+    <path d="M642 530 L668 536 L646 546 Z" fill="#FF5C8A"/>
+    <path d="M644 538 L664 554 L640 552 Z" fill="#FFC93C"/>
+    <path d="M640 546 L652 566 L634 560 Z" fill="#19B5B0"/>
+    <path d="M110 640 C130 540 135 440 170 360" stroke="#1F6B5C" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <use href="#crown" transform="translate(170 360)"/>
+    <path d="M1340 640 C1320 540 1310 450 1280 380" stroke="#1F6B5C" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <use href="#crown" transform="translate(1280 380) scale(-1 1)"/>
+    <path d="M0 30 Q720 150 1440 30" stroke="#9A6A85" stroke-width="2" fill="none"/>
+    <g stroke="#F4B6CB" stroke-width="1">
+      <polygon points="34,36.6 86,42.6 60,85.6" fill="#FF5C8A"/>
+      <polygon points="154,53.3 206,59.3 180,102.3" fill="#FFC93C"/>
+      <polygon points="274,66.6 326,72.6 300,115.6" fill="#19B5B0"/>
+      <polygon points="394,76.6 446,82.6 420,125.6" fill="#FFFFFF"/>
+      <polygon points="514,83.3 566,89.3 540,132.3" fill="#FF8A65"/>
+      <polygon points="634,86.6 686,92.6 660,135.6" fill="#FF5C8A"/>
+      <polygon points="754,92.6 806,86.6 780,135.6" fill="#FFC93C"/>
+      <polygon points="874,89.3 926,83.3 900,132.3" fill="#19B5B0"/>
+      <polygon points="994,82.6 1046,76.6 1020,125.6" fill="#FFFFFF"/>
+      <polygon points="1114,72.6 1166,66.6 1140,115.6" fill="#FF8A65"/>
+      <polygon points="1234,59.3 1286,53.3 1260,102.3" fill="#FF5C8A"/>
+      <polygon points="1354,42.6 1406,36.6 1380,85.6" fill="#FFC93C"/>
+    </g>
+    <use href="#fl" x="-20" y="520" width="140" height="140"/>
+    <use href="#flp" x="90" y="580" width="90" height="90"/>
+    <use href="#flp" x="1300" y="540" width="120" height="120"/>
+    <use href="#fl" x="1230" y="590" width="80" height="80"/>
+  </svg>
+  <div class="hero-text">
+    <p class="flag" aria-hidden="true">🇹🇭</p>
+    <p class="script">Notre lune de miel à</p>
+    <h1>Phuket</h1>
+    <p class="datepill">Du 24 décembre 2026 au 5 janvier 2027</p>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 30 C180 70 360 -5 540 25 C720 55 900 5 1080 30 C1260 55 1350 25 1440 35 L1440 80 L0 80 Z" fill="#FFFFFF" opacity=".55"/>
+    <path d="M0 42 C180 80 360 10 540 38 C720 66 900 18 1080 42 C1260 66 1350 38 1440 46 L1440 80 L0 80 Z" fill="#FFF7F2"/>
+  </svg>
+</header>
+
+<section class="intro">
+  <p class="pill-big">💍 12 jours / 11 nuits – 2 personnes</p>
+  <p class="lead">Un séjour qui combine détente, plages, excursions, découvertes locales, restaurants et moments romantiques, sans chercher à visiter toute l'île à toute vitesse.</p>
+  <div class="countdown"><span aria-hidden="true">⏳</span><span id="countdown-text">…</span></div>
+  <nav class="toc" aria-label="Sommaire">
+    <a href="#hotels">🏡 Hôtels</a>
+    <a href="#programme">📅 Programme</a>
+    <a href="#options">🌺 Options</a>
+    <a href="#non-retenues">✋ Non retenues</a>
+    <a href="#budget">💰 Budget</a>
+    <a href="#argent">💵 Argent</a>
+    <a href="#conseils">🧳 Conseils</a>
+    <a href="#liens">🔗 Liens</a>
+    <a href="#objectif">❤️ Objectif</a>
+  </nav>
+</section>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="search" role="search">
+      <svg class="s-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Rechercher une adresse, une activité, un lieu…" autocomplete="off" spellcheck="false" aria-label="Rechercher dans le programme" aria-controls="results" aria-expanded="false">
+      <span class="s-key" id="q-key" aria-hidden="true">/</span>
+      <button class="s-clear" id="q-clear" type="button" aria-label="Effacer la recherche" hidden>×</button>
+      <div class="results" id="results" role="listbox" aria-label="Résultats de la recherche" hidden></div>
+    </div>
+    <div class="bar-top">
+      <span><strong id="pct">0 %</strong> de notre programme vécu</span>
+      <span id="count">0 / 0</span>
+    </div>
+    <div class="progress" role="progressbar" aria-label="Progression du programme" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress">
+      <span class="fill" id="progress-fill"></span>
+      <span class="thumb" id="progress-thumb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
+    </div>
+    <nav class="chips" id="chips" aria-label="Aller à un jour"></nav>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section class="block" id="hotels">
+    <div class="sec-head"><span class="num">1</span><h2>Nos hôtels et l'organisation du séjour</h2></div>
+    <div class="hotels" id="hotel-list"></div>
+  </section>
+
+  <section class="block" id="programme">
+    <div class="sec-head"><span class="num">2</span><h2>Programme jour par jour</h2><span class="orn" aria-hidden="true">♡</span></div>
+    <div class="toolbar">
+      <button class="btn" type="button" id="open-all">Tout déplier</button>
+      <button class="btn" type="button" id="close-all">Tout replier</button>
+      <button class="btn hot" type="button" id="goto-today" hidden>Aujourd'hui</button>
+    </div>
+    <div class="days" id="days"></div>
+  </section>
+
+  <section class="block" id="options">
+    <div class="sec-head"><span class="num">3</span><h2>Autres adresses et activités à garder en option</h2>
+      <p>Ces propositions ne sont pas supprimées définitivement, mais je ne veux pas surcharger le programme.</p></div>
+    <div class="postcards" id="option-list"></div>
+  </section>
+
+  <section class="block" id="non-retenues">
+    <div class="sec-head"><span class="num">4</span><h2>Activités non retenues dans le programme principal</h2></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Activité</th><th>Décision</th><th>Raison</th></tr></thead>
+        <tbody id="skip-list"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="block" id="budget">
+    <div class="sec-head"><span class="num">5</span><h2>Budget global pour deux personnes</h2></div>
+    <div class="stack">
+      <div class="card envelope">
+        <p style="font-size:34px;margin:0" aria-hidden="true">💰</p>
+        <p style="font-size:19px"><b>Notre enveloppe cible : 700 à 800 € pour les dépenses sur place.</b></p>
+        <p>Les vols et les hôtels sont déjà réglés et ne sont pas inclus dans cette enveloppe.</p>
+        <p>À titre de planification, avec un taux indicatif de 37 THB pour 1 €, cela représente environ 25 900 à 29 600 THB.</p>
+      </div>
+      <div class="card tracker">
+        <div class="tr-row h"><span>Poste de dépense</span><span>Budget indicatif pour deux</span><span>Dépensé (THB)</span></div>
+        <div id="tracker"></div>
+        <div class="tr-row tot"><span>TOTAL</span><span class="bud">28 642 THB</span><span></span></div>
+        <div class="sumgrid">
+          <div><b id="sum-spent">0 THB</b><span>dépensé à ce jour</span></div>
+          <div><b id="sum-left">28 642 THB</b><span>reste sur le budget</span></div>
+          <div><b id="sum-eur">0 €</b><span>dépensé (taux indicatif 37 THB / €)</span></div>
+        </div>
+      </div>
+      <p style="text-align:center;font-size:18px">Soit environ <b>774 €</b> avec le taux de conversion indicatif utilisé.</p>
+      <div class="grid3">
+        <div class="card listcard"><p>Ce budget est une enveloppe de planification, pas un prix garanti. Il faudra surveiller les dépenses, surtout les transports, les restaurants touristiques et les achats.</p></div>
+        <div class="card listcard">
+          <h3>Pour rester dans l'enveloppe :</h3>
+          <ul>
+            <li>Ne pas ajouter le quad et le jet-ski.</li>
+            <li>Ne pas réserver une excursion supplémentaire coûteuse.</li>
+            <li>Choisir un seul grand restaurant spécial en plus du deuxième dîner romantique prévu.</li>
+            <li>Privilégier les restaurants locaux pour les autres repas.</li>
+            <li>Utiliser Grab/Bolt lorsque le prix est raisonnable et comparer avec les taxis.</li>
+            <li>Garder une réserve pour les imprévus.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="argent">
+    <div class="sec-head"><span class="num">6</span><h2>Organisation de l'argent</h2></div>
+    <div class="grid3">
+      <div class="card listcard">
+        <h3>💵 Argent liquide en bahts</h3>
+        <p>Prévoir environ <span class="hl">12 000 THB</span> en espèces pour :</p>
+        <ul><li>Petits restaurants.</li><li>Marchés.</li><li>Entrées.</li><li>Petites dépenses.</li><li>Pourboires et achats.</li></ul>
+      </div>
+      <div class="card listcard">
+        <h3>💳 Carte bancaire</h3>
+        <p>Garder environ <span class="hl">16 600 THB</span> d'équivalent disponible sur la carte pour :</p>
+        <ul><li>Excursion Phi Phi.</li><li>Grab/Bolt.</li><li>Restaurants et dépenses acceptant la carte.</li><li>Réservations et achats plus importants.</li></ul>
+      </div>
+      <div class="card listcard">
+        <h3>🔐 Réserve de sécurité</h3>
+        <p>Garder environ <span class="hl">100 €</span> de secours séparément, sans les intégrer au budget prévu.</p>
+      </div>
+    </div>
+    <p class="warn" style="margin-top:16px"><span aria-hidden="true">💱</span><span>Ne pas échanger tout l'argent à l'aéroport sans comparer les taux de change.</span></p>
+  </section>
+
+  <section class="block" id="conseils">
+    <div class="sec-head"><span class="num">7</span><h2>Conseils pratiques pour le séjour</h2></div>
+    <div class="grid3" id="tips"></div>
+    <div class="card listcard prep" style="margin-top:16px">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px">
+        <h3 style="margin:0">📌 Réservations à anticiper</h3>
+        <div class="mini" style="font-weight:800;font-size:14px"><span id="prep-count">0 / 5</span><span class="track"><i id="prep-fill"></i></span></div>
+      </div>
+      <div class="list" id="prep-list" style="margin-top:10px"></div>
+    </div>
+  </section>
+
+  <section class="block" id="liens">
+    <div class="sec-head"><span class="num">8</span><h2>Liens utiles</h2></div>
+    <div class="linkgrid" id="link-list"></div>
+  </section>
+
+  <section class="block" id="objectif">
+    <div class="goal">
+      <p class="script">❤️ Notre objectif</p>
+      <h2>Profiter de notre lune de miel sans courir partout.</h2>
+      <p style="margin:18px 0 0;color:#FFD6E3">Les priorités de ce séjour sont :</p>
+      <ol>
+        <li>Profiter de notre villa avec piscine privée.</li>
+        <li>Vivre l'expérience Phi Phi et Maya Bay.</li>
+        <li>Découvrir les plus beaux paysages et les plages de Phuket.</li>
+        <li>Découvrir Phuket Old Town et ses cafés.</li>
+        <li>Profiter de moments romantiques et de bons restaurants.</li>
+        <li>Découvrir la vie locale à travers les marchés et les petites sorties.</li>
+        <li>Garder du temps pour nous reposer et profiter des hôtels.</li>
+      </ol>
+      <p class="final"><b>Le programme reste flexible : si une journée est fatigante ou si la météo n'est pas favorable, nous pouvons déplacer une activité secondaire. Le plus important est de profiter du voyage ensemble.</b></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="script" aria-hidden="true">♡</p>
+  <p>Les cases cochées et les dépenses sont enregistrées dans ce navigateur, sur cet appareil.</p>
+  <button class="btn" type="button" id="reset">Tout réinitialiser</button>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* =========================================================
+   CONTENU — texte repris tel quel du programme
+   ========================================================= */
+const S = (name, items, minor) => ({ t: "s", name, items, minor });   // checklist (activités)
+const H = (name, check) => ({ t: "h", name, check });                 // sous-titre (cochable si check)
+const P = (text, bold) => ({ t: "p", text, bold });                   // paragraphe
+const L = (label, items) => ({ t: "l", label, items });               // liste d'informations
+const K = (label, url) => ({ t: "k", label, url });                   // lien
+const C = (title, blocks) => ({ t: "c", title, blocks });             // encadré d'informations
+const W = (bold, text) => ({ t: "w", bold, text });                   // avertissement
+const B = (lines, totalLabel, total, suffix) => ({ t: "b", lines, totalLabel, total, suffix }); // budget du jour
+
+const HOTELS = {
+  h1: {
+    title: "🏡 Hôtel 1 – Boutique Resort Private Pool Villa Phuket", ico: "🏡", bg: "linear-gradient(135deg,#FFD3E0,#FFE9F0)",
+    when: "Du 24 au 27 décembre 2026 – 3 nuits",
+    lines: [
+      ["Adresse :", "72/11-18 T. Soi Lum Sai, Thepkasatree Rd, Pa Klok, Thalang, Phuket 83110."],
+      ["Objectif :", "profiter au maximum de la villa et de sa piscine privée, se reposer après le voyage et faire quelques visites proches."]
+    ],
+    list: [
+      "Check-in : à partir de 14 h.",
+      "Check-out : avant 12 h.",
+      "Dépôt de garantie : 1 000 THB en espèces, remboursable au départ.",
+      "Petit-déjeuner : environ 150 THB/personne, à confirmer avec l'hôtel.",
+      "L'hôtel a confirmé une décoration de chambre pour la lune de miel et un transfert aéroport offert selon les échanges avec lui."
+    ],
+    site: "https://www.boutiqueresortphuket.com/"
+  },
+  h2: {
+    title: "🏨 Hôtel 2 – A&J Holiday Villa Phuket", ico: "🏨", bg: "linear-gradient(135deg,#C8F0EC,#E6FAF8)",
+    when: "Du 27 décembre 2026 au 2 janvier 2027 – 6 nuits",
+    lines: [
+      ["Adresse communiquée :", "E Chaofah Rd, Mueang Phuket 83130, Phuket."],
+      ["Objectif :", "profiter des excursions, des plages, des visites et des sorties nocturnes."]
+    ],
+    list: [], site: null
+  },
+  h3: {
+    title: "🏨 Hôtel 3 – Aochalong Villa Resort & Spa", ico: "🏨", bg: "linear-gradient(135deg,#FFE7A8,#FFF5D8)",
+    when: "Du 2 au 5 janvier 2027 – 3 nuits",
+    lines: [
+      ["Adresse :", "5/26 Moo 9 Soi Porn Chalong, East Chaofa Rd, Chalong, Phuket 83130."],
+      ["Objectif :", "terminer le séjour tranquillement dans le secteur de Chalong, avec quelques dernières sorties dans le sud de l'île."]
+    ],
+    list: [], site: "https://www.aochalongvillaandspa.com/"
+  }
+};
+
+const DAYS = [
+  { id: "d1", date: "2026-12-24", wd: "Jeu", num: "24", mon: "déc", label: "Jeudi 24 décembre", title: "Arrivée à Phuket", hotels: ["h1"],
+    goal: "rejoindre l'hôtel et commencer tranquillement notre lune de miel.",
+    blocks: [
+      S(null, ["Arrivée à l'aéroport de Phuket en soirée.", "Récupération des bagages.", "Transfert vers Boutique Resort Private Pool Villa.", "Installation dans la villa et découverte de la piscine privée.", "Petite soirée tranquille à l'hôtel.", "Dîner léger si nécessaire."]),
+      P("transfert aéroport-hôtel organisé avec l'hôtel.", "Transport :"),
+      B(["Transfert : offert selon confirmation de l'hôtel.", "Repas léger : 300–500 THB.", "Petites dépenses : 100 THB."], "Total indicatif", "400–600 THB", "."),
+      P("Pas de visite prévue ce soir-là : nous avons trois nuits pour profiter de la villa.")
+    ] },
+  { id: "d2", date: "2026-12-25", wd: "Ven", num: "25", mon: "déc", label: "Vendredi 25 décembre", title: "Journée détente et première prière du vendredi", hotels: ["h1"],
+    goal: "profiter de la piscine privée et ne pas trop bouger.",
+    blocks: [
+      S("Matin", ["Petit-déjeuner à l'hôtel.", "Profiter de la piscine privée.", "Photos et moments tranquilles dans la villa."]),
+      S("Midi", ["Prévoir la prière du vendredi (Jumu'ah).", "Une mosquée à vérifier dans le secteur de Pa Klok est Miftahul Mumineen Mosque, à Baan Pak Cheed. Confirmer l'horaire et l'accès auprès de la mosquée ou de l'hôtel avant de partir.", "Déjeuner après la prière."]),
+      S("Après-midi", ["Retour à l'hôtel.", "Piscine, repos et éventuellement massage."]),
+      S("Soirée", ["Dîner à l'hôtel ou dans un restaurant proche.", "Profiter de la piscine et de la villa."]),
+      C("Options pour le repas :", [L(null, ["Restaurant de l'hôtel : pratique, sans déplacement.", "Petit restaurant local dans le secteur de Pa Klok : à choisir selon les horaires et les avis du jour."])]),
+      B(["Petit-déjeuner : 300 THB.", "Transport pour la mosquée : 200–400 THB.", "Déjeuner : 300–400 THB.", "Dîner : 400–600 THB.", "Massage éventuel : 600–1 000 THB pour deux, selon la durée et le lieu."], "Total indicatif sans massage", "1 200–1 700 THB", ".")
+    ] },
+  { id: "d3", date: "2026-12-26", wd: "Sam", num: "26", mon: "déc", label: "Samedi 26 décembre", title: "Bang Pae Waterfall et retour à la villa", hotels: ["h1"],
+    goal: "découvrir un peu la nature de Phuket tout en gardant une bonne partie de la journée pour la piscine.",
+    blocks: [
+      S("Matin", ["Petit-déjeuner.", "Départ en taxi/Grab vers Bang Pae Waterfall.", "Petite randonnée dans la forêt tropicale jusqu'à la cascade.", "Photos et découverte du site.", "Ne pas prévoir une longue randonnée : l'objectif est une visite courte et agréable."]),
+      C("Bang Pae Waterfall", [
+        L(null, ["Entrée annoncée pour les visiteurs étrangers : environ 200 THB/personne.", "Prévoir des chaussures adaptées : les rochers et le chemin peuvent être glissants.", "Le débit de la cascade peut être moins impressionnant en saison sèche."]),
+        K("Informations :", "https://www.thailandtourismdirectory.go.th/en/attraction/2678")
+      ]),
+      S("Déjeuner", ["Déjeuner local dans le secteur de Pa Klok ou retour vers l'hôtel selon l'heure."]),
+      S("Après-midi", ["Retour à Boutique Resort.", "Piscine privée, repos et photos.", "Profiter de la dernière journée complète dans la villa."]),
+      S("Soirée", ["Dîner romantique à l'hôtel ou dans un restaurant à proximité."]),
+      B(["Transport aller-retour : 500–800 THB.", "Entrées : 400 THB.", "Déjeuner : 300–400 THB.", "Dîner : 500–700 THB."], "Total indicatif", "1 700–2 300 THB", ".")
+    ] },
+  { id: "d4", date: "2026-12-27", wd: "Dim", num: "27", mon: "déc", label: "Dimanche 27 décembre", title: "Ma Doo Bua Café et transfert vers A&J", hotels: ["h1", "h2"],
+    goal: "profiter de Ma Doo Bua sans risquer de perdre ou d'abîmer les bagages pendant la visite.",
+    blocks: [
+      S("Matin", ["Petit-déjeuner.", "Préparer les bagages.", "Check-out avant 12 h.", "Demander à la réception de conserver les valises jusqu'à environ 15 h. Il faut obtenir leur accord à l'avance."]),
+      S("Midi – Ma Doo Bua Café", ["Prendre un taxi depuis l'hôtel.", "Visiter Ma Doo Bua Café.", "Profiter du décor et des célèbres grands nénuphars.", "Déjeuner ou prendre un café et quelques desserts.", "Faire les photos et profiter du cadre sans se presser."]),
+      C(null, [P("310/51 Moo 1, Baan Don-Cherngtalay Road, Thep Krasatti, Thalang.", "Adresse :"), K("Site :", "https://www.madoobua.com/")]),
+      S("Vers 15 h", ["Retour en taxi à Boutique Resort.", "Récupération des bagages à la réception.", "Transfert direct vers A&J Holiday Villa Phuket.", "Installation et repos."]),
+      S("Soirée", ["Petite marche dans les environs de l'hôtel.", "Repérage du 7-Eleven le plus proche.", "Dîner simple.", "Coucher tôt : départ très matinal le lendemain pour Phi Phi."]),
+      B(["Transport de la journée : 700–1 000 THB.", "Café, boissons et déjeuner : 500–800 THB.", "Dîner : 300–500 THB."], "Total indicatif", "1 500–2 300 THB", ".")
+    ] },
+  { id: "d5", date: "2026-12-28", wd: "Lun", num: "28", mon: "déc", label: "Lundi 28 décembre", title: "Phi Phi Island : notre grande excursion", hotels: ["h2"],
+    star: "La journée la plus importante de notre séjour.",
+    goal: "découvrir les îles Phi Phi en partant très tôt pour limiter l'affluence à Maya Bay.",
+    blocks: [
+      S("Très tôt le matin", ["Réveil vers 4 h 30.", "Préparation rapide.", "Petit-déjeuner léger si l'organisateur le propose.", "Pick-up à l'hôtel vers 5 h, à confirmer sur le voucher.", "Départ vers le port."]),
+      H("Excursion en speedboat"),
+      P("L'option retenue est une excursion « Early Bird » au départ de Phuket."),
+      S("Programme annoncé :", ["Maya Bay.", "Pileh Lagoon.", "Viking Cave.", "Monkey Bay.", "Snorkeling.", "Phi Phi Don.", "Bamboo Island."], true),
+      P("L'avantage de cette formule est de rejoindre Maya Bay tôt, avant l'arrivée des plus gros groupes."),
+      C(null, [
+        L("Prix indicatif actuellement affiché :", ["3 771 THB/personne après réduction.", "Pour deux : 7 542 THB."]),
+        L("Le prix comprend notamment :", ["Transport en speedboat.", "Transfert hôtel aller-retour.", "Guide anglophone.", "Frais de parc national.", "Masque de snorkeling.", "Petit-déjeuner léger.", "Déjeuner.", "Boissons et eau.", "Assurance excursion."]),
+        P("Le déjeuner halal est disponible sur demande : le signaler au moment de la réservation."),
+        K("Réservation :", "https://www.discoverphiphi.com/service-page/phuket-early-bird-day-tour-to-phi-phi")
+      ]),
+      H("À propos du longtail boat"),
+      P("Nous souhaitions également découvrir le traditionnel bateau longtail thaïlandais."),
+      P("La formule Early Bird ci-dessus est en speedboat, donc elle ne garantit pas cette expérience. Il existe des excursions privées en longtail, mais elles impliquent un budget supplémentaire et ne remplacent pas nécessairement le transfert rapide depuis Phuket."),
+      P("Pour respecter notre budget, nous privilégions le speedboat Early Bird. Nous ne réserverons un longtail supplémentaire que si le prix et les conditions sont intéressants."),
+      S("Après-midi", ["Retour à l'hôtel vers 15–16 h environ, selon le déroulement de l'excursion.", "Douche, repos et récupération."]),
+      S("Soirée", ["Dîner simple près de l'hôtel.", "Pas de sortie fatigante."]),
+      B(["Excursion Phi Phi : 7 542 THB.", "Dépenses supplémentaires : 300–500 THB."], "Total indicatif", "7 842–8 042 THB", ".")
+    ] },
+  { id: "d6", date: "2026-12-29", wd: "Mar", num: "29", mon: "déc", label: "Mardi 29 décembre", title: "Wat Chalong, Big Buddha et Three Monkeys", hotels: ["h2"],
+    goal: "découvrir deux sites emblématiques et profiter d'un restaurant original.",
+    blocks: [
+      S("Matin", ["Petit-déjeuner.", "Départ pour Wat Chalong.", "Visite du temple et découverte de son architecture.", "Photos et promenade dans le complexe."]),
+      P("Wat Chalong est l'un des temples les plus connus de Phuket."),
+      S("Fin de matinée – Big Buddha", ["Départ vers Big Buddha.", "Visite du site et panorama sur le sud de Phuket.", "Photos et découverte des lieux."]),
+      W("Attention :", "l'accès au Big Buddha a connu des restrictions et des fermetures. Même si les fiches touristiques affichent des horaires, il faut vérifier l'ouverture réelle, l'accès routier et les conditions de visite juste avant de partir. Si le site est fermé, ne pas insister : nous garderons Wat Chalong et profiterons du temps gagné."),
+      S("Déjeuner", ["Déjeuner local dans le secteur de Chalong.", "Retour à l'hôtel pour une pause si nécessaire."]),
+      S("Après-midi", ["Repos à l'hôtel.", "Piscine et temps libre."]),
+      S("Soirée – Three Monkeys", ["Départ pour Three Monkeys Restaurant.", "Dîner dans un cadre tropical au milieu de la végétation.", "Profiter de l'ambiance et du décor."]),
+      C(null, [
+        P("105 Moo 4, Wichit, Phuket.", "Adresse :"),
+        K("Site et menu :", "https://threemonkeysphuket.com/menu"),
+        L("Quelques prix affichés sur le menu :", ["Frites : 90 THB.", "Ailes de poulet : 250 THB.", "Fish and chips : 390 THB.", "Plats de poisson : environ 390–690 THB.", "Plats de viande : certains dépassent 800 THB."]),
+        P("Prévoir environ 1 200–1 800 THB pour deux selon les plats et boissons. Le restaurant sert aussi des plats contenant du porc : vérifier les ingrédients et les conditions de préparation si nécessaire.")
+      ]),
+      B(["Transport : 500–800 THB.", "Déjeuner : 300–400 THB.", "Three Monkeys : 1 200–1 800 THB."], "Total indicatif", "2 000–3 000 THB", ".")
+    ] },
+  { id: "d7", date: "2026-12-30", wd: "Mer", num: "30", mon: "déc", label: "Mercredi 30 décembre", title: "Phuket Old Town, Mashaa et Phuketique", hotels: ["h2"],
+    goal: "découvrir le centre historique de Phuket, ses rues colorées, ses cafés et sa gastronomie.",
+    blocks: [
+      S("Matin", ["Petit-déjeuner.", "Départ vers Phuket Old Town.", { text: "Promenade dans les rues historiques :", sub: ["Thalang Road.", "Soi Romanee.", "Dibuk Road.", "Phang Nga Road."] }, "Photos des maisons sino-portugaises et découverte des petites boutiques."]),
+      H("Déjeuner – Mashaa Halal Cafe", true),
+      C(null, [
+        P("Une adresse à privilégier pour déjeuner dans le centre historique."),
+        P("55 Ratsada Road, Phuket Old Town.", "Adresse :"),
+        L(null, ["Cuisine thaïlandaise et plats de café.", "Prix indicatif : 0–200 THB/personne selon la sélection.", "Note relevée : environ 4,8/5 pour plus de 800 avis."]),
+        P("10 h–20 h, fermé le jeudi. Vérifier pendant les fêtes.", "Horaires annoncés :")
+      ]),
+      S("Après-midi", ["Continuer la visite à pied.", "Découvrir les boutiques et les ruelles.", "Pause café et dessert chez Phuketique."]),
+      C("Phuketique Coffee Bar", [
+        L(null, ["Adresse : 2 Ranong Road, Phuket Old Town.", "Spécialité : Burnt Butter Toast.", "Prix annoncé : environ 220 THB.", "Café : environ 90–120 THB.", "Note relevée : environ 4,5/5 pour plus de 3 000 avis."]),
+        K("Informations :", "https://www.phuket101.net/phuketique-coffee-bar/")
+      ]),
+      H("Autres cafés possibles"),
+      L(null, ["Dou Brew Coffee & Craft : pour une pause café dans Old Town.", "Coffee near me.phuket : petit café spécialisé dans le café filtre, sur Soi Rommani.", "Kor Ra Kang : option pour un petit-déjeuner ou une pause dans un cadre décoré, mais pas un arrêt obligatoire."]),
+      S("Fin de journée", ["Continuer la promenade.", "Dîner dans Old Town ou prendre un repas léger.", "Retour à l'hôtel."]),
+      B(["Transport aller-retour : 500–800 THB.", "Déjeuner : 300–500 THB.", "Café et dessert : 300–500 THB.", "Dîner : 400–600 THB."], "Total indicatif", "1 500–2 400 THB", ".")
+    ] },
+  { id: "d8", date: "2026-12-31", wd: "Jeu", num: "31", mon: "déc", label: "Jeudi 31 décembre", title: "Plage et soirée du Nouvel An à Patong", hotels: ["h2"],
+    goal: "profiter de la plage, puis vivre l'ambiance du réveillon.",
+    blocks: [
+      S("Matin", ["Petit-déjeuner.", "Départ vers Patong Beach.", "Profiter de la plage et de la mer.", "Prévoir suffisamment de temps pour le retour à l'hôtel."]),
+      S("Après-midi", ["Retour à l'hôtel.", "Douche, changement de vêtements et repos.", "Préparation pour la soirée."]),
+      P("Ce retour à l'hôtel est important : nous ne voulons pas enchaîner directement la plage et la soirée sans pouvoir nous changer."),
+      S("Soirée – Patong et Bangla Road", ["Départ vers Patong en début de soirée.", "Dîner.", "Promenade à Bangla Road.", "Découverte de l'ambiance festive.", "Se diriger ensuite vers la plage pour le compte à rebours et les éventuels feux d'artifice."]),
+      W("Important concernant les feux d'artifice :", "nous ne devons pas considérer qu'un spectacle public sur Patong Beach est garanti tant qu'un programme officiel n'a pas été publié. Vérifier les annonces locales et les restrictions de circulation avant le 31 décembre."),
+      B(["Transport aller-retour : 700–1 000 THB.", "Déjeuner : 300–400 THB.", "Dîner : 500–800 THB.", "Boissons et petites dépenses : 200–400 THB."], "Total indicatif", "1 700–2 600 THB", "."),
+      P("Prévoir davantage si nous choisissons une soirée payante ou un établissement avec consommation minimale.")
+    ] },
+  { id: "d9", date: "2027-01-01", wd: "Ven", num: "1er", mon: "jan", label: "Vendredi 1er janvier", title: "Journée tranquille et prière du vendredi", hotels: ["h2"],
+    goal: "récupérer après le réveillon et profiter d'une journée plus calme.",
+    blocks: [
+      S("Matin", ["Réveil sans précipitation.", "Petit-déjeuner.", "Repos à l'hôtel."]),
+      S("Midi", ["Prévoir la prière du vendredi.", "Demander à la réception d'A&J de nous indiquer la mosquée la plus proche dans le secteur de Chalong et de confirmer l'horaire de Jumu'ah.", "Prévoir le déplacement en taxi si nécessaire."]),
+      S("Après-midi", ["Déjeuner.", "Retour à l'hôtel.", "Piscine et repos."]),
+      S("Soirée", ["Dîner simple.", "Petite promenade près de l'hôtel si nous en avons envie."]),
+      B(["Transport : 200–400 THB.", "Déjeuner : 300–400 THB.", "Dîner : 400–600 THB.", "Petites dépenses : 100–200 THB."], "Total indicatif", "1 000–1 600 THB", ".")
+    ] },
+  { id: "d10", date: "2027-01-02", wd: "Sam", num: "2", mon: "jan", label: "Samedi 2 janvier", title: "Transfert vers Aochalong Villa Resort & Spa", hotels: ["h2", "h3"],
+    goal: "changer d'hôtel et profiter d'une journée légère.",
+    blocks: [
+      S("Matin", ["Petit-déjeuner.", "Préparer les bagages.", "Check-out d'A&J selon l'horaire prévu."]),
+      S("Midi", ["Transfert vers Aochalong Villa Resort & Spa.", "Dépôt des bagages et check-in selon disponibilité.", "Déjeuner dans le secteur de Chalong."]),
+      S("Après-midi", ["Installation.", "Découverte de l'hôtel.", "Piscine et repos."]),
+      S("Fin de journée", ["Si nous sommes en forme : petite sortie vers Promthep Cape pour admirer le coucher du soleil.", "Sinon, garder Promthep pour une autre occasion ou simplement profiter de l'hôtel."]),
+      B(["Transfert : 200–400 THB.", "Déjeuner : 300–400 THB.", "Dîner : 400–600 THB."], "Total indicatif", "900–1 400 THB", ", hors éventuelle sortie à Promthep.")
+    ] },
+  { id: "d11", date: "2027-01-03", wd: "Dim", num: "3", mon: "jan", label: "Dimanche 3 janvier", title: "Central Phuket et Naka Weekend Market", hotels: ["h3"],
+    goal: "shopping, découverte d'un grand centre commercial et soirée dans un marché local.",
+    blocks: [
+      S("Matin", ["Petit-déjeuner.", "Matinée tranquille à l'hôtel."]),
+      S("Début d'après-midi – Central Phuket", ["Départ vers Central Phuket.", "Découverte du centre commercial.", "Shopping, boutiques et éventuellement déjeuner.", "Pause au frais."]),
+      C("Central Phuket", [L(null, ["Adresse : 74–75 Moo 5, Vichitsongkram Road, Wichit.", "Horaires annoncés : 10 h–22 h.", "C'est un centre commercial moderne, et non un quartier d'Old Town."])]),
+      S("Fin d'après-midi et soirée – Naka Weekend Market", ["Départ vers Naka Market.", "Découverte des stands de nourriture, vêtements, souvenirs et produits locaux.", "Dîner sur place.", "Profiter de l'ambiance du marché."]),
+      C("Naka Weekend Market", [
+        L(null, ["Adresse : Wirat Hong Yok Road, Wichit.", "Ouvert samedi et dimanche, environ 16 h–22 h.", "Entrée gratuite."]),
+        K("Site :", "https://www.phuketnakamarket.com/")
+      ]),
+      B(["Transport : 500–800 THB.", "Déjeuner : 300–400 THB.", "Dîner au marché : 400–600 THB.", "Shopping : 300–600 THB."], "Total indicatif", "1 500–2 400 THB", ".")
+    ] },
+  { id: "d12", date: "2027-01-04", wd: "Lun", num: "4", mon: "jan", label: "Lundi 4 janvier", title: "Kata, Karon, Rock Beach Swing et coucher de soleil", hotels: ["h3"],
+    goal: "terminer le séjour avec une belle journée plage et une expérience romantique au coucher du soleil.",
+    blocks: [
+      S("Matin", ["Petit-déjeuner.", "Départ vers Kata Beach ou Karon Beach.", "Profiter de la mer et de la plage."]),
+      S("Midi", ["Déjeuner dans le secteur de Kata ou Karon.", "Retour à l'hôtel pour douche et changement de vêtements."]),
+      S("Après-midi – Karon Viewpoint et Rock Beach Swing", ["Départ vers Karon Viewpoint.", "Admirer le panorama sur les plages du sud.", "Continuer vers Rock Beach Swing.", "Profiter des installations photo et de la vue sur la mer."]),
+      C("Rock Beach Swing", [L(null, ["Attraction photo en bord de mer.", "Note relevée : environ 4,3/5 pour plus de 700 avis.", "Prévoir un coût d'entrée ou de photos selon le forfait choisi. Vérifier le tarif avant d'entrer."])]),
+      S("Fin d'après-midi – A Blanket & A Pillow", ["Rejoindre A Blanket & A Pillow.", "Profiter du coucher de soleil dans ce café-restaurant avec vue sur la mer.", "Prendre un café, un dessert ou dîner selon l'appétit."]),
+      C(null, [
+        P("10/1 Laemsai Road, Karon.", "Adresse :"),
+        P("mardi à dimanche, 10 h 30–19 h 30. Fermé le lundi. La cuisine ferme avant la fermeture du café.", "Horaires annoncés :"),
+        K("Site :", "https://ablanketandapillow.com/")
+      ]),
+      H("Alternative dîner"),
+      P("Tree Bay peut être envisagé si le menu, les tarifs et les avis récents nous conviennent. Je ne le place pas comme réservation obligatoire : les avis disponibles sont mitigés."),
+      B(["Transport : 600–900 THB.", "Déjeuner : 300–500 THB.", "Rock Beach Swing : tarif à confirmer, prévoir une enveloppe de 400–800 THB.", "Café/dîner : 500–800 THB."], "Total indicatif", "1 800–3 000 THB", ".")
+    ] },
+  { id: "d13", date: "2027-01-05", wd: "Mar", num: "5", mon: "jan", label: "Mardi 5 janvier", title: "Départ", hotels: ["h3"],
+    goal: "rejoindre l'aéroport sans stress.",
+    blocks: [
+      S(null, ["Réveil tôt.", "Petit-déjeuner si l'horaire le permet.", "Vérification des bagages et des documents.", "Départ de l'hôtel suffisamment tôt pour rejoindre l'aéroport."]),
+      P("Pour un vol à 10 h 30, prévoir le départ de l'hôtel vers 7 h–7 h 30, à ajuster selon le terminal, le type de vol et les conditions de circulation."),
+      P("Aucune visite prévue ce jour-là.")
+    ] }
+];
+
+const OPTIONS = [
+  ["Hilltop Cafe", ["À considérer pour une pause avec vue panoramique.", "Détour à prévoir : ne pas organiser une sortie spéciale uniquement pour ce café.", "Vérifier l'adresse exacte et les horaires avant de partir."]],
+  ["The Cozy Cafe", ["Option café supplémentaire si nous sommes déjà dans le secteur de Patong/Tri Trang.", "Ne mérite pas un déplacement dédié."]],
+  ["Super Cheap Market", ["Grand marché-entrepôt local.", "Intéressant pour découvrir un commerce moins touristique.", "Éloigné de certains itinéraires : à faire seulement si le trajet s'intègre naturellement à une autre sortie."]],
+  ["Kor Ra Kang", ["Café décoré, intéressant pour les photos et un petit-déjeuner.", "À choisir à la place d'un autre café, pas en plus de tous les arrêts prévus à Old Town."]],
+  ["Massage", ["À privilégier près de l'hôtel ou dans un établissement bien noté.", "Comparer le prix avec le massage proposé par l'hôtel avant de choisir.", "Éviter les établissements qui ne présentent pas clairement leurs tarifs."]]
+];
+
+const SKIPPED = [
+  ["Ethical Elephant Sanctuary", "Non retenu", "Le coût pour deux est important par rapport aux autres priorités. Une formule d'observation seule existe, mais elle reste une dépense supplémentaire."],
+  ["Quad", "Non retenu", "Activité payante, fatigante et non indispensable avec Phi Phi déjà au programme."],
+  ["Jet-ski", "Non retenu", "Coût supplémentaire et risque de litiges sur les dommages au matériel."],
+  ["Freedom Beach", "Suspendu", "La plage est signalée fermée depuis août 2026, sans date de réouverture confirmée dans les dernières informations disponibles."],
+  ["Phang Nga Bay / James Bond Island", "Non retenu", "Excursion supplémentaire coûteuse et journée entière, alors que Phi Phi est notre priorité."],
+  ["Hanuman World", "Non retenu", "Activité relativement chère et moins prioritaire que les plages et les visites déjà prévues."],
+  ["Yona Beach Club", "Non retenu", "Budget élevé et ambiance moins adaptée à nos priorités."],
+  ["Café del Mar", "Non retenu", "Dépenses potentiellement élevées pour une expérience de beach club."],
+  ["Longtail privé à Phi Phi", "Non réservé", "Le speedboat Early Bird offre une journée complète à un coût plus maîtrisé. Le longtail reste une option si un tarif intéressant se présente."]
+];
+
+const POSTES = [
+  ["Excursion Phi Phi Early Bird", 7542],
+  ["Transports Grab/Bolt/taxis", 5200],
+  ["Repas et cafés habituels", 7000],
+  ["Deux dîners spéciaux/romantiques", 3000],
+  ["Entrées et activités prévues", 1300],
+  ["Massage éventuel", 1000],
+  ["Shopping et souvenirs", 900],
+  ["Réserve pour imprévus", 2700]
+];
+const BUDGET_TOTAL = 28642, RATE = 37;
+
+const TIPS = [
+  ["🚕 Transports", ["Installer Grab et Bolt avant le départ.", "Comparer les deux applications avant chaque trajet.", "Vérifier le prix final avant de confirmer.", "Éviter les taxis non officiels.", "Pour les trajets importants, réserver avec une marge de temps.", "Ne pas compter sur la marche pour les longues distances : Phuket est une île étendue et les trottoirs sont parfois inexistants."]],
+  ["🏖️ Plages", ["Prévoir maillot, serviette, crème solaire et eau.", "Vérifier les drapeaux et les conditions de baignade.", "Après la plage, retour à l'hôtel pour que nous puissions nous doucher et nous changer avant une autre sortie."]],
+  ["🚤 Phi Phi", ["Réserver à l'avance pendant la haute saison.", "Confirmer l'heure exacte du pick-up la veille.", "Prévenir l'organisateur pour le repas halal.", "Prévoir protection solaire, lunettes, chapeau, vêtements adaptés et éventuellement un médicament contre le mal de mer si nécessaire.", "Respecter les consignes concernant les singes : ne pas les nourrir et garder ses distances."]],
+  ["🕌 Mosquées et repas", ["Vérifier les horaires de Jumu'ah la veille.", "Demander à l'hôtel les indications exactes.", "Pour les restaurants, demander confirmation des ingrédients et de la préparation halal lorsque cela est important."]]
+];
+
+const PREP = [
+  "Excursion Phi Phi Early Bird du 28 décembre.",
+  "Confirmation du transfert aéroport-hôtel.",
+  "Confirmation de la conservation des bagages le 27 décembre.",
+  "Vérification de l'accès au Big Buddha.",
+  "Vérification du programme du Nouvel An à Patong."
+];
+
+const LINKS = [
+  ["Boutique Resort", "https://www.boutiqueresortphuket.com/"],
+  ["Aochalong Villa Resort & Spa", "https://www.aochalongvillaandspa.com/"],
+  ["Ma Doo Bua Café", "https://www.madoobua.com/"],
+  ["Phi Phi Early Bird", "https://www.discoverphiphi.com/service-page/phuket-early-bird-day-tour-to-phi-phi"],
+  ["Three Monkeys", "https://threemonkeysphuket.com/menu"],
+  ["A Blanket & A Pillow", "https://ablanketandapillow.com/"],
+  ["Naka Weekend Market", "https://www.phuketnakamarket.com/"],
+  ["Phuketique", "https://www.phuket101.net/phuketique-coffee-bar/"]
+];
+
+/* =========================================================
+   SAUVEGARDE (localStorage)
+   ========================================================= */
+const KEY = "phuket-lune-de-miel-v2";
+let state = { checks: {}, prep: {}, dep: {} };
+try { const raw = localStorage.getItem(KEY); if (raw) state = Object.assign(state, JSON.parse(raw)); } catch (e) {}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+
+/* =========================================================
+   RENDU
+   ========================================================= */
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fmt = (n) => Math.round(n).toLocaleString("fr-FR");
+const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>';
+const item = (id, text, checked, cls) => `<label class="item${cls ? " " + cls : ""}"><input type="checkbox" data-id="${id}"${checked ? " checked" : ""}><span class="hb">${HEART}</span><span class="txt">${esc(text)}</span></label>`;
+const link = (url) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(url)}</a>`;
+
+function periodIcon(n) {
+  if (/^Très tôt/.test(n)) return "🌄";
+  if (/^Matin/.test(n)) return "🌅";
+  if (/^(Midi|Déjeuner)/.test(n)) return "☀️";
+  if (/^Fin de matinée/.test(n)) return "🛕";
+  if (/^(Après-midi|Début d'après-midi|Vers 15 h)/.test(n)) return "🌴";
+  if (/^Fin d'après-midi/.test(n)) return "🌇";
+  if (/^(Soirée|Fin de journée)/.test(n)) return "🌙";
+  return { "Excursion en speedboat": "🚤", "À propos du longtail boat": "⛵", "Autres cafés possibles": "☕", "Alternative dîner": "🍽️" }[n] || "🌺";
+}
+
+const ALL_IDS = [], DAY_IDS = {};
+
+function renderBlocks(day, blocks, prefix) {
+  return blocks.map((b, bi) => {
+    const key = `${prefix}-${bi}`;
+    switch (b.t) {
+      case "s": {
+        const head = b.name ? (b.minor ? `<p class="minor">${esc(b.name)}</p>` : `<p class="period"><span class="ic" aria-hidden="true">${periodIcon(b.name)}</span>${esc(b.name)}</p>`) : "";
+        const rows = b.items.map((it, ii) => {
+          const id = `${key}-${ii}`;
+          const text = typeof it === "string" ? it : it.text;
+          ALL_IDS.push(id); DAY_IDS[day.id].push(id);
+          let html = item(id, text, !!state.checks[id]);
+          if (typeof it === "object" && Array.isArray(it.sub)) {
+            html += `<div class="sublist">${it.sub.map((st, si) => {
+              const sid = `${id}-${si}`;
+              ALL_IDS.push(sid); DAY_IDS[day.id].push(sid);
+              return item(sid, st, !!state.checks[sid]);
+            }).join("")}</div>`;
+          }
+          return html;
+        }).join("");
+        return `<div>${head}<div class="list">${rows}</div></div>`;
+      }
+      case "h": {
+        if (b.check) {
+          const id = `${key}-h`;
+          ALL_IDS.push(id); DAY_IDS[day.id].push(id);
+          return `<div class="list">${item(id, periodIcon(b.name) + " " + b.name, !!state.checks[id], "head")}</div>`;
+        }
+        return `<p class="period"><span class="ic" aria-hidden="true">${periodIcon(b.name)}</span>${esc(b.name)}</p>`;
+      }
+      case "p": return `<p class="para">${b.bold ? `<b>${esc(b.bold)}</b> ` : ""}${esc(b.text)}</p>`;
+      case "l": return `<div>${b.label ? `<p class="para"><b>${esc(b.label)}</b></p>` : ""}<ul style="margin:4px 0 0;padding-left:20px">${b.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+      case "k": return `<p class="lnk"><b>${esc(b.label)}</b> ${link(b.url)}</p>`;
+      case "c": return `<div class="box">${b.title ? `<h4><span aria-hidden="true">🌺</span>${esc(b.title)}</h4>` : ""}${renderBlocks(day, b.blocks, key + "c")}</div>`;
+      case "w": return `<p class="warn"><span aria-hidden="true">⚠️</span><span><b>${esc(b.bold)}</b> ${esc(b.text)}</span></p>`;
+      case "b": return `
+        <div class="budget">
+          <h4>💰 Budget estimé pour deux</h4>
+          <ul>${b.lines.map((l) => { const i = l.indexOf(" : "); return `<li><span>${esc(l.slice(0, i))} :</span><span>${esc(l.slice(i + 3))}</span></li>`; }).join("")}</ul>
+          <p class="total">${esc(b.totalLabel)} : <span class="amt">${esc(b.total)}</span>${esc(b.suffix)}</p>
+        </div>`;
+    }
+    return "";
+  }).join("");
+}
+
+// Hôtels
+document.getElementById("hotel-list").innerHTML = Object.values(HOTELS).map((h) => `
+  <article class="card hotel">
+    <div class="hotel-top" style="background:${h.bg}">
+      <span class="ico" aria-hidden="true">${h.ico}</span>
+      <h3>${esc(h.title.replace(/^\S+\s/, ""))}</h3>
+      <p class="when" style="margin:6px 0 0">${esc(h.when)}</p>
+    </div>
+    <div class="hotel-body">
+      ${h.lines.map(([b, t]) => `<p><b>${esc(b)}</b> ${esc(t)}</p>`).join("")}
+      ${h.list.length ? `<ul>${h.list.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+      ${h.site ? `<p class="lnk"><b>Site :</b> ${link(h.site)}</p>` : ""}
+    </div>
+  </article>`).join("");
+
+// Jours
+const pad = (n) => String(n).padStart(2, "0");
+const now = new Date();
+const todayISO = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+
+document.getElementById("days").innerHTML = DAYS.map((day) => {
+  DAY_IDS[day.id] = [];
+  const body = renderBlocks(day, day.blocks, day.id);
+  const [h, h2] = day.hotels;
+  return `
+  <details class="day${day.star ? " star" : ""}" id="${day.id}" data-date="${day.date}">
+    <summary>
+      <div class="medal ${h}"><small>${day.wd}</small><b>${day.num}</b><span>${day.mon}</span>${h2 ? `<i class="next ${h2}"></i>` : ""}</div>
+      <div>
+        <div class="sum-date">${esc(day.label)}</div>
+        <h3>${esc(day.title)}</h3>
+        <div class="meta"><span class="mini"><span aria-hidden="true">♥</span><span data-daycount="${day.id}"></span><span class="track"><i data-dayfill="${day.id}"></i></span></span><span class="today-badge" hidden data-todaybadge>Aujourd'hui</span></div>
+      </div>
+      <span class="chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M6 9l6 6 6-6"/></svg></span>
+    </summary>
+    <div class="day-body">
+      ${day.star ? `<p class="ribbon">${esc(day.star)}</p>` : ""}
+      <p class="objective">🎯 Objectif : ${esc(day.goal)}</p>
+      ${body}
+    </div>
+  </details>`;
+}).join("");
+
+document.getElementById("chips").innerHTML = DAYS.map((d) =>
+  `<a class="chip" href="#${d.id}" data-chip="${d.id}">${d.wd} ${d.num} <span class="c" data-chipcount="${d.id}"></span></a>`).join("");
+
+document.getElementById("option-list").innerHTML = OPTIONS.map(([t, lines]) =>
+  `<div class="card postcard"><h3>${esc(t)}</h3><ul>${lines.map((l) => `<li>${esc(l)}</li>`).join("")}</ul></div>`).join("");
+
+document.getElementById("skip-list").innerHTML = SKIPPED.map(([a, d, r]) =>
+  `<tr><td><b>${esc(a)}</b></td><td><span class="tag${d === "Suspendu" ? " s" : ""}">${esc(d)}</span></td><td>${esc(r)}</td></tr>`).join("");
+
+document.getElementById("tracker").innerHTML = POSTES.map(([l, b], i) => `
+  <div class="tr-row">
+    <span>${esc(l)}</span>
+    <span class="bud">${fmt(b)} THB</span>
+    <input type="number" inputmode="decimal" min="0" step="10" placeholder="0" aria-label="Montant dépensé pour ${esc(l)}, en THB" data-dep="${i}" value="${esc(state.dep[i] ?? "")}">
+    <span class="meter"><i data-meter="${i}"></i></span>
+  </div>`).join("");
+
+document.getElementById("tips").innerHTML = TIPS.map(([t, lines]) =>
+  `<div class="card listcard"><h3>${t}</h3><ul>${lines.map((l) => `<li>${esc(l)}</li>`).join("")}</ul></div>`).join("");
+
+document.getElementById("prep-list").innerHTML = PREP.map((t, i) => item("prep-" + i, `${i + 1}. ${t}`, !!state.prep["prep-" + i])).join("");
+
+document.getElementById("link-list").innerHTML = LINKS.map(([l, u]) =>
+  `<a href="${esc(u)}" target="_blank" rel="noopener"><b>${esc(l)} :</b> <span>${esc(u)}</span></a>`).join("");
+
+/* =========================================================
+   PROGRESSION ET DÉPENSES
+   ========================================================= */
+const completed = new Set();
+function updateProgress(fromDay) {
+  const done = ALL_IDS.filter((id) => state.checks[id]).length;
+  const pct = ALL_IDS.length ? Math.round((done / ALL_IDS.length) * 100) : 0;
+  document.getElementById("progress-fill").style.width = pct + "%";
+  document.getElementById("progress-thumb").style.left = pct + "%";
+  document.getElementById("progress").setAttribute("aria-valuenow", pct);
+  document.getElementById("pct").textContent = pct + " %";
+  document.getElementById("count").textContent = `${done} / ${ALL_IDS.length} ♥`;
+
+  DAYS.forEach((d) => {
+    const ids = DAY_IDS[d.id];
+    const n = ids.filter((id) => state.checks[id]).length;
+    const full = ids.length > 0 && n === ids.length;
+    document.querySelector(`[data-dayfill="${d.id}"]`).style.width = (ids.length ? (n / ids.length) * 100 : 0) + "%";
+    document.querySelector(`[data-daycount="${d.id}"]`).textContent = `${n}/${ids.length}`;
+    document.querySelector(`[data-chipcount="${d.id}"]`).textContent = full ? "♥" : `${n}/${ids.length}`;
+    document.querySelector(`[data-chip="${d.id}"]`).classList.toggle("done", full);
+    document.getElementById(d.id).classList.toggle("complete", full);
+    if (full && fromDay === d.id && !completed.has(d.id)) celebrate(`${d.label} : journée vécue ! 💗`);
+    if (full) completed.add(d.id); else completed.delete(d.id);
+  });
+  if (fromDay && pct === 100) celebrate("100 % ! Joyeuse lune de miel 💍❤️", 44);
+
+  const p = PREP.filter((_, i) => state.prep["prep-" + i]).length;
+  document.getElementById("prep-count").textContent = `${p} / ${PREP.length}`;
+  document.getElementById("prep-fill").style.width = (p / PREP.length) * 100 + "%";
+}
+
+function updateSpending() {
+  let spent = 0;
+  POSTES.forEach(([, b], i) => {
+    const v = parseFloat(state.dep[i]) || 0;
+    spent += v;
+    const bar = document.querySelector(`[data-meter="${i}"]`);
+    bar.style.width = Math.min(100, (v / b) * 100) + "%";
+    bar.classList.toggle("over", v > b);
+  });
+  const left = BUDGET_TOTAL - spent;
+  document.getElementById("sum-spent").textContent = fmt(spent) + " THB";
+  const el = document.getElementById("sum-left");
+  el.textContent = fmt(left) + " THB";
+  el.classList.toggle("neg", left < 0);
+  document.getElementById("sum-eur").textContent = "≈ " + fmt(spent / RATE) + " €";
+}
+
+/* =========================================================
+   INTERACTIONS
+   ========================================================= */
+document.addEventListener("change", (e) => {
+  const cb = e.target.closest("input[type=checkbox][data-id]");
+  if (!cb) return;
+  const id = cb.dataset.id;
+  const bucket = id.startsWith("prep-") ? state.prep : state.checks;
+  if (cb.checked) bucket[id] = true; else delete bucket[id];
+  save();
+  updateProgress(cb.checked ? id.split("-")[0] : null);
+  if (cb.checked && !id.startsWith("prep-")) sparkle(cb.closest("label"));
+});
+
+document.addEventListener("input", (e) => {
+  const inp = e.target.closest("input[data-dep]");
+  if (!inp) return;
+  const v = inp.value.trim();
+  if (v === "") delete state.dep[inp.dataset.dep]; else state.dep[inp.dataset.dep] = v;
+  save(); updateSpending();
+});
+
+document.getElementById("open-all").addEventListener("click", () => document.querySelectorAll("details.day").forEach((d) => (d.open = true)));
+document.getElementById("close-all").addEventListener("click", () => document.querySelectorAll("details.day").forEach((d) => (d.open = false)));
+document.getElementById("chips").addEventListener("click", (e) => {
+  const a = e.target.closest("a[data-chip]");
+  if (a) document.getElementById(a.dataset.chip).open = true;
+});
+document.getElementById("reset").addEventListener("click", () => {
+  if (!confirm("Décocher toutes les cases et effacer les dépenses saisies ?")) return;
+  state = { checks: {}, prep: {}, dep: {} }; save();
+  document.querySelectorAll("input[type=checkbox][data-id]").forEach((c) => (c.checked = false));
+  document.querySelectorAll("input[data-dep]").forEach((i) => (i.value = ""));
+  completed.clear(); updateProgress(); updateSpending();
+  toast("Tout a été réinitialisé.");
+});
+
+/* Petites célébrations */
+const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+let tTimer;
+function toast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(tTimer); tTimer = setTimeout(() => t.classList.remove("show"), 2800);
+}
+function celebrate(msg, n = 22) {
+  toast(msg);
+  if (reduced) return;
+  const g = ["💗", "🌺", "💍", "🌴", "✨", "🌸", "☀️"];
+  for (let i = 0; i < n; i++) {
+    const s = document.createElement("span");
+    s.className = "burst"; s.textContent = g[i % g.length];
+    s.style.left = Math.random() * 100 + "vw";
+    s.style.animationDelay = Math.random() * 0.8 + "s";
+    s.style.fontSize = 16 + Math.random() * 20 + "px";
+    document.body.appendChild(s);
+    setTimeout(() => s.remove(), 3800);
+  }
+}
+function sparkle(label) {
+  if (reduced || !label) return;
+  const r = label.querySelector(".hb").getBoundingClientRect();
+  for (let i = 0; i < 5; i++) {
+    const s = document.createElement("span");
+    s.textContent = "♥";
+    s.style.cssText = `position:fixed;left:${r.left + r.width / 2}px;top:${r.top + r.height / 2}px;color:#E8457C;font-size:${10 + Math.random() * 8}px;pointer-events:none;z-index:60;transition:transform .7s ease-out,opacity .7s ease-out`;
+    document.body.appendChild(s);
+    const a = Math.random() * Math.PI * 2, d = 24 + Math.random() * 22;
+    requestAnimationFrame(() => { s.style.transform = `translate(${Math.cos(a) * d}px,${Math.sin(a) * d - 10}px)`; s.style.opacity = "0"; });
+    setTimeout(() => s.remove(), 800);
+  }
+}
+
+/* Compte à rebours et jour en cours */
+(function () {
+  const el = document.getElementById("countdown-text");
+  const start = new Date(2026, 11, 24), end = new Date(2027, 0, 5);
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const DAY = 86400000;
+  if (today < start) {
+    const n = Math.round((start - today) / DAY);
+    el.textContent = n === 1 ? "Départ demain !" : `J-${n} avant notre lune de miel`;
+  } else if (today <= end) {
+    el.textContent = `Nous y sommes : jour ${Math.round((today - start) / DAY) + 1} sur 13`;
+  } else {
+    el.textContent = "Lune de miel vécue ❤️";
+  }
+  const card = document.querySelector(`details.day[data-date="${todayISO}"]`);
+  if (card) {
+    card.classList.add("today"); card.open = true;
+    card.querySelector("[data-todaybadge]").hidden = false;
+    document.querySelector(`[data-chip="${card.id}"]`).classList.add("today");
+    const btn = document.getElementById("goto-today");
+    btn.hidden = false;
+    btn.addEventListener("click", () => { card.open = true; card.scrollIntoView({ behavior: "smooth" }); });
+  } else {
+    document.getElementById("d1").open = true;
+  }
+})();
+
+DAYS.forEach((d) => { const ids = DAY_IDS[d.id]; if (ids.length && ids.every((id) => state.checks[id])) completed.add(d.id); });
+updateProgress();
+updateSpending();
+
+/* =========================================================
+   RECHERCHE PAR MOT-CLÉ
+   ========================================================= */
+(function () {
+  const q = document.getElementById("q"), box = document.getElementById("results");
+  const clearBtn = document.getElementById("q-clear"), keyHint = document.getElementById("q-key");
+  // sans accents ni majuscules, même longueur que le texte d'origine
+  const fold = (s) => { let o = ""; for (let i = 0; i < s.length; i++) { if (s[i] === " " || s[i] === " ") { o += " "; continue; } const f = s[i].normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); o += f.length === 1 ? f : s[i]; } return o; };
+
+  const SEL = [
+    "summary h3", ".ribbon", ".objective", "label.item", ".period", ".minor", ".para", "li", ".lnk", ".box h4", ".warn", ".total",
+    "#skip-list tr", ".hotel h3", ".hotel .when", ".hotel-body p", ".postcard h3", ".listcard h3", ".listcard p",
+    ".linkgrid a", ".goal h2", ".envelope p", ".sec-head p", ".tr-row:not(.h):not(.tot) > span:first-child"
+  ].join(",");
+
+  function context(el) {
+    const d = el.closest("details.day");
+    if (d) { const day = DAYS.find((x) => x.id === d.id); return `${day.label} · ${day.title}`; }
+    const sec = el.closest("section.block, .intro");
+    const h = sec && sec.querySelector(".sec-head h2") ? sec.querySelector(".sec-head h2").textContent : "Notre objectif";
+    const card = el.closest(".hotel, .postcard, .listcard");
+    const ct = card && card.querySelector("h3") ? card.querySelector("h3").textContent.trim() : "";
+    return ct && ct !== el.textContent.trim() ? `${h} · ${ct}` : h;
+  }
+
+  const INDEX = [...document.querySelectorAll("main " + SEL.split(",").join(", main "))].map((el) => {
+    const text = el.textContent.replace(/\s+/g, " ").trim();
+    return { el, text, f: fold(text), ctx: context(el) };
+  }).filter((e) => e.text);
+
+  function snippet(text, f, words) {
+    let first = Infinity;
+    words.forEach((w) => { const i = f.indexOf(w); if (i >= 0 && i < first) first = i; });
+    let start = Math.max(0, first - 55), end = Math.min(text.length, start + 170);
+    if (end - start < 170) start = Math.max(0, end - 170);
+    const ranges = [];
+    words.forEach((w) => { let i = f.indexOf(w, start); while (i >= 0 && i < end) { ranges.push([i, Math.min(end, i + w.length)]); i = f.indexOf(w, i + w.length); } });
+    ranges.sort((a, b) => a[0] - b[0]);
+    let html = start > 0 ? "…" : "", pos = start;
+    ranges.forEach(([a, b]) => { if (a < pos) a = pos; if (b <= a) return; html += esc(text.slice(pos, a)) + "<mark>" + esc(text.slice(a, b)) + "</mark>"; pos = b; });
+    html += esc(text.slice(pos, end)) + (end < text.length ? "…" : "");
+    return html;
+  }
+
+  let found = [], active = -1;
+  function run() {
+    const raw = q.value.trim();
+    clearBtn.hidden = !raw; keyHint.hidden = !!raw;
+    const words = fold(raw).split(/\s+/).filter(Boolean);
+    if (!raw || raw.length < 2) { close(); return; }
+    found = INDEX.filter((e) => words.every((w) => e.f.includes(w)));
+    active = found.length ? 0 : -1;
+    const shown = found.slice(0, 50);
+    box.innerHTML = found.length
+      ? `<div class="rh">${found.length} résultat${found.length > 1 ? "s" : ""}${found.length > 50 ? " (50 premiers)" : ""}</div>` +
+        shown.map((e, i) => `<button type="button" class="res${i === 0 ? " active" : ""}" role="option" data-i="${i}"><small>${esc(e.ctx)}</small><span>${snippet(e.text, e.f, words)}</span></button>`).join("")
+      : `<div class="empty">Aucun résultat pour « ${esc(raw)} ».</div>`;
+    box.hidden = false; q.setAttribute("aria-expanded", "true");
+  }
+  function close() { box.hidden = true; q.setAttribute("aria-expanded", "false"); }
+  function setActive(i) {
+    const btns = box.querySelectorAll(".res");
+    if (!btns.length) return;
+    active = (i + btns.length) % btns.length;
+    btns.forEach((b, k) => b.classList.toggle("active", k === active));
+    btns[active].scrollIntoView({ block: "nearest" });
+  }
+  function go(i) {
+    const e = found[i]; if (!e) return;
+    close(); q.blur();
+    const d = e.el.closest("details.day"); if (d) d.open = true;
+    const target = e.el.matches(".tr-row > span") ? e.el.parentElement : e.el;
+    requestAnimationFrame(() => {
+      target.scrollIntoView({ block: "center", behavior: reduced ? "auto" : "smooth" });
+      target.classList.remove("flash"); void target.offsetWidth; target.classList.add("flash");
+      setTimeout(() => target.classList.remove("flash"), 2500);
+    });
+  }
+
+  let timer;
+  q.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(run, 120); });
+  q.addEventListener("focus", () => { if (q.value.trim().length >= 2) run(); });
+  q.addEventListener("keydown", (ev) => {
+    if (ev.key === "ArrowDown") { ev.preventDefault(); setActive(active + 1); }
+    else if (ev.key === "ArrowUp") { ev.preventDefault(); setActive(active - 1); }
+    else if (ev.key === "Enter") { ev.preventDefault(); go(active < 0 ? 0 : active); }
+    else if (ev.key === "Escape") { q.value = ""; run(); q.blur(); }
+  });
+  box.addEventListener("mousedown", (ev) => ev.preventDefault());
+  box.addEventListener("click", (ev) => { const b = ev.target.closest(".res"); if (b) go(+b.dataset.i); });
+  clearBtn.addEventListener("click", () => { q.value = ""; run(); q.focus(); });
+  document.addEventListener("click", (ev) => { if (!ev.target.closest(".search")) close(); });
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key === "/" && !/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)) { ev.preventDefault(); q.focus(); q.select(); }
+  });
+})();
+</script>
+</body>
+</html>
